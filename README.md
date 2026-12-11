@@ -1,4 +1,4 @@
-# Hi, I'm Paul Vincent Jor 👋
+# Hi, I'm Paul Jor 👋
 
 **Full-Stack Developer** based in the Philippines
 
