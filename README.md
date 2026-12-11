@@ -4,7 +4,11 @@
 
 I have 4+ years of experience building, testing and maintaining web and mobile applications for international clients. I work mainly with **React + TypeScript** on the front end and **Python + FastAPI** or **Node.js** on the back end.
 
-🌐 **Portfolio:** [pauljor.pages.dev](https://pauljor.pages.dev/)
+## Connect with me
+
+- 🌐 **Portfolio:** [pauljor.pages.dev](https://pauljor.pages.dev/)
+- 💼 **LinkedIn:** [linkedin.com/in/paul-jor](https://www.linkedin.com/in/paul-jor)
+- 📫 **Email:** [jorpaulvincent@gmail.com](mailto:jorpaulvincent@gmail.com)
 
 ## What I do
 
